@@ -34,18 +34,21 @@ under 60 seconds total for all 8.
 
 | instance | theme | bytes | points |
 |----------|-------|-------|--------|
-| i001 | flat | 11,597 | 763 |
-| i002 | rich | 51,024 | 716 |
-| i003 | alpha | 100,211 | 714 |
-| i004 | grey | 102,363 | 716 |
-| i005 | flat | 17,310 | 715 |
-| i006 | rich | 170,547 | 720 |
-| i007 | alpha | 58,305 | 729 |
-| i008 | grey | 24,937 | 713 |
+| i001 | flat | 12,905 | 698 |
+| i002 | rich | 52,486 | 698 |
+| i003 | alpha | 101,632 | 705 |
+| i004 | grey | 103,703 | 708 |
+| i005 | flat | 17,995 | 691 |
+| i006 | rich | 172,269 | 714 |
+| i007 | alpha | 61,082 | 700 |
+| i008 | grey | 25,624 | 696 |
 
-Practice score **723,116** (house fixed-Paeth baseline: 420,399; scale
-compressor: 666,661). Two runs are byte-identical; runtime ≈ 49 s on one
-CPU; every output is ≤ 4 MiB and the repository is 33 KiB.
+Practice score **701,182** (house fixed-Paeth baseline: 420,399; scale
+compressor: 666,661). Two runs are byte-identical; runtime ≈ 25 s wall
+(≈ 18 s CPU) on one CPU, after the speed fix for the round-1 grader
+timeout (the first version scored 723,116 but took ≈ 49 s and timed
+out in the grader sandbox); every output is ≤ 4 MiB and the repository
+is 33 KiB.
 
 ## Run it
 
